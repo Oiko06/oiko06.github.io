@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Konstantinos Oikonomou · Engineering portfolio</title>
+<meta name="description" content="Four open-source browser tools for digital signals, sensor calibration, energy use and CPU scheduling.">
+<style>
+*{box-sizing:border-box}body{margin:auto;max-width:1280px;padding:0 5%;font:16px/1.55 system-ui,sans-serif;background:#f6f5ef;color:#122d33}
+a{color:inherit;text-underline-offset:4px}a:hover{color:#087566}header,footer,.row,nav{display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap}
+header,footer{padding:22px 0;border-bottom:1px solid #bdc9c4;font-size:14px;font-weight:600}header b{background:#10283d;color:#65f1ca;padding:8px 11px;border-radius:50%}header a,nav a{text-decoration:none}
+main{display:grid;grid-template-columns:1fr 1.12fr;gap:6%;align-items:center;margin:72px 0 80px}h1{font-size:clamp(38px,5.25vw,76px);line-height:1;letter-spacing:-.065em;margin:20px 0 24px;font-weight:620}p{color:#455c60;max-width:48ch}small,output{font:600 12px/1.5 ui-monospace,monospace;letter-spacing:.07em;text-transform:uppercase}small{color:#116e64}.cta{display:inline-block;background:#12353b;color:white;padding:11px 18px;border-radius:6px;margin-top:12px;text-decoration:none}.cta:hover{background:#146253;color:white}
+figure{margin:0;padding:24px;border-radius:16px;background:#10283d;color:#efffff;min-width:0}figure small,output{color:#65f1ca}figure p{margin:8px 0;color:#d4e4ee;font-size:14px;min-height:44px}button{color:#cde2ed;background:none;padding:7px 10px;border:1px solid #456072;border-radius:5px;font:inherit;font-size:13px;cursor:pointer}button[aria-pressed=true],button:hover{background:#65f1ca;color:#10283d;border-color:#65f1ca}nav{justify-content:start;gap:6px}svg{display:block;width:100%;margin:22px 0;background-size:10% 25%;background-image:linear-gradient(#2c4256 1px,transparent 1px),linear-gradient(90deg,#2c4256 1px,transparent 1px)}input{width:100%;accent-color:#65f1ca;margin:12px 0}output{font-size:16px}h2{font-size:32px;letter-spacing:-.04em;margin:0 0 16px}article{display:grid;grid-template-columns:1fr 1.4fr auto;align-items:center;gap:5%;padding:28px 0;border-top:1px solid #bdc9c4}article p{margin:0}h3{margin:4px 0;font-size:26px;letter-spacing:-.04em}article nav{gap:16px;font-weight:600;font-size:14px}article nav a:first-child{color:#087566}details{margin-top:9px;font-size:14px}summary{cursor:pointer;color:#12695c}footer{border-top:1px solid #bdc9c4;border-bottom:none;margin:30px 0}
+@media(max-width:850px){main,article{grid-template-columns:1fr;gap:16px}main{margin:36px 0 44px;gap:32px}figure{padding:18px}h1{font-size:clamp(36px,10vw,62px)}figure .row{gap:4px}article{padding:20px 0}nav{gap:5px}button{padding:6px 8px}header{gap:10px}}
+</style></head>
+<body><header><b>KO</b><nav><a href="#projects">Projects</a>　<a href="https://github.com/Oiko06">GitHub ↗</a></nav></header>
+<main><div><small>Electrical &amp; Computer Engineering</small><h1>Konstantinos<br>Oikonomou</h1>
+<p>I study at the University of the Peloponnese in Greece. I build browser tools to check engineering calculations against measurements and simulations.</p><a class="cta" href="#projects">Explore my projects ↓</a></div>
+<figure><div class="row"><small>Interactive experiments</small><small id="count"></small></div>
+<svg viewBox="0 0 440 160" aria-hidden="true" id="chart"></svg>
+<div class="row"><label for="slider" id="param"></label><output id="result" for="slider"></output></div><input id="slider" type="range"><p id="note"></p>
+<nav aria-label="Choose an experiment"><button>Signal</button><button>Sensor</button><button>Energy</button><button>CPU</button></nav></figure></main>
+<section id="projects"><h2>Open-source projects</h2><article><div><small>01 / Signal processing</small><h3>SignalLab</h3></div><div><p>Compare FFT windows or measure QPSK bit errors with 95% Wilson intervals.</p><details><summary>Try an example</summary><p>Set noise to zero and compare the spectrum at 64 Hz and 960 Hz.</p></details></div><nav><a href="/SignalLab/" aria-label="Open SignalLab">Launch ↗</a><a href="https://github.com/Oiko06/SignalLab" aria-label="SignalLab source">Code</a></nav></article><article><div><small>02 / Instrumentation</small><h3>CalibrateFit</h3></div><div><p>Fit a sensor calibration line and inspect residuals. Import decimal-comma CSV files.</p><details><summary>Try an example</summary><p>Paste three rows: 0;1,25 then 1;3,25 then 2;5,25. Look for a slope of 2.</p></details></div><nav><a href="/CalibrateFit/" aria-label="Open CalibrateFit">Launch ↗</a><a href="https://github.com/Oiko06/CalibrateFit" aria-label="CalibrateFit source">Code</a></nav></article><article><div><small>03 / Energy</small><h3>WattLedger</h3></div><div><p>Compare two electricity tariffs and save your equipment settings in a local JSON file.</p><details><summary>Try an example</summary><p>Set a 100 W load to 10 hours per day for 30 days. With zero standby, expect 30 kWh.</p></details></div><nav><a href="/WattLedger/" aria-label="Open WattLedger">Launch ↗</a><a href="https://github.com/Oiko06/WattLedger" aria-label="WattLedger source">Code</a></nav></article><article><div><small>04 / Operating systems</small><h3>OS-Viz</h3></div><div><p>Step through four CPU scheduling policies. The companion planner also exports maintenance dates.</p><details><summary>Try an example</summary><p>Compare the same jobs under FCFS and Round Robin. Watch when the shortest job first runs.</p></details></div><nav><a href="/OS-Viz/" aria-label="Open OS-Viz">Launch ↗</a><a href="https://github.com/Oiko06/OS-Viz" aria-label="OS-Viz source">Code</a><a lang="el" href="/OS-Viz/daily.html">Η μέρα μου ↗</a></nav></article></section>
+<footer><span>Konstantinos Oikonomou · Greece</span><a href="https://github.com/Oiko06/oiko06.github.io#contributing">Contribute to a project ↗</a></footer>
+<script>
+const el=id=>document.getElementById(id), slider=el('slider'),buttons=document.querySelectorAll('button')
+const configs=[['Tone frequency (Hz)',1,1023,960],['Reference input',0,10,4],['Hours per day',0,24,10],['Time slice (ticks)',1,6,2]]
+let mode=0
+function draw(){
+ const n=Number(slider.value), mint='#65f1ca', gold='#ffc77b',blue='#89baff'
+ let svg='',out,note
+ const line=(points,c)=>svg+='<polyline fill="none" stroke="'+c+'" stroke-width="2.5" points="'+points.join(' ')+'"/>'
+ const dot=(x,y,c)=>svg+='<circle cx="'+x+'" cy="'+y+'" r="4" fill="'+c+'"/>'
+ const bar=(x,y,w,h,c)=>svg+='<rect x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'" rx="3" fill="'+c+'"/>'
+ if(mode===0){
+  const alias=Math.min(n,1024-n)
+  const y=i=>80-59*Math.sin(2*Math.PI*(n>512?-alias:alias)*i/1024)
+  line(Array.from({length:513},(_,i)=>[10+420*i/512,y(i/16)]),mint)
+  for(let i=0;i<=32;i++)dot(10+420*i/32,y(i),gold)
+  out=n+' Hz'
+  note=n===512?'At 512 Hz this zero-phase sine is sampled at its zero crossings.':'At 1,024 samples/s, the dots match a '+alias+' Hz sine. The curve shows the sampled frequency.'
+ }else if(mode===1){
+  const x=v=>20+40*v,y=v=>143-12*v
+  line([[x(0),y(0)],[x(10),y(10)]],mint)
+  for(const [a,b] of [[0,0.2],[2,1.6],[5,5.4],[8,7.6],[10,10.2]])dot(x(a),y(b),blue)
+  line([[x(n),150],[x(n),y(n)]],gold);dot(x(n),y(n),gold)
+  out=n+' → '+(2*n+1.25).toFixed(2)
+  note='The fitted line predicts a sensor reading of 2x + 1.25. Blue dots are synthetic observations.'
+ }else if(mode===2){
+  for(let i=0;i<24;i++)bar(6+18*i,25,14,110,i<n?mint:'#355268')
+  out=n+' h · '+3*n+' kWh'
+  note='A 100 W device over 30 days costs €'+(0.6*n).toFixed(2)+' at €0.20/kWh, with no standby load or fixed fees.'
+ }else{
+  const work=[7,4,2];let t=0
+  while(work.some(Boolean))work.forEach((v,i)=>{if(v){const d=Math.min(v,n);bar(12+t*32,12+i*52,d*32-3,32,[mint,gold,blue][i]);t+=d;work[i]-=d}})
+  out=n+(n===1?' tick':' ticks')
+  note='Round Robin runs three jobs of 7, 4 and 2 ticks. All arrive together. Each row tracks one job.'
+ }
+ el('chart').innerHTML=svg;el('result').textContent=out;el('note').textContent=note
+}
+function select(i){
+ mode=i;const [name,min,max,value]=configs[i]
+ el('param').textContent=name;el('count').textContent='0'+(i+1)+' / 04'
+ Object.assign(slider,{min,max,value})
+ buttons.forEach((b,j)=>b.setAttribute('aria-pressed',j===i))
+ draw()
+}
+buttons.forEach((b,i)=>b.onclick=()=>select(i));slider.oninput=draw;select(0)
+</script></body></html>
